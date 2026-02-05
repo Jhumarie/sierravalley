@@ -1,0 +1,167 @@
+.section-3{
+    padding: 2rem 0;
+    justify-items: center;
+    width: 100%;
+}
+
+.team-title{
+    margin-top: 4rem;
+    justify-items: center;
+    display: grid;
+    gap: 0.8rem;
+    width: 100%;
+}
+
+.team-title h1{
+    font-size: clamp(1.3rem, 4vw, 2.4rem);
+    font-weight: 500;
+}
+
+.team-title p{
+    text-align: center;
+    width: 40%;
+    line-height: clamp(0.8, 4vw, 1.3rem);
+    font-size: 1.2rem;
+    color: rgba(0, 0, 0, 0.521);
+}
+
+.team-persons{
+    margin-top: 3rem;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+}
+
+.team-persons .team-persons-box{
+    border: 1px solid rgba(0, 0, 0, 0.192);
+    width: 21%;
+    height: 85%;
+    padding: 1.5rem;
+    display: grid;
+    text-align: center;
+    gap: 2rem;
+    position: relative;
+    z-index: 1;
+    transition: 0.3s;
+    overflow: hidden;
+}
+
+.team-persons .team-persons-box:hover .person-social{
+    top: -100px;
+}
+
+.team-persons .team-persons-box:hover .team-text{
+    position: relative;
+    top: 300px;
+}
+
+.team-persons .team-persons-box::after{
+    content: "";
+    position: absolute;
+    background-color: rgba(224, 155, 5, 0.288);
+    transition: 0.3s ease-in;
+    height: 100%;
+    width: 0%;
+    z-index: -1;
+    right: 0;
+}
+
+.team-persons .team-persons-box:hover::after{
+    width: 50%;
+}   
+
+.team-persons .team-persons-box::before{
+    content: "";
+    position: absolute;
+    background-color: rgba(224, 155, 5, 0.288);
+    transition: 0.3s ease-in;
+    height: 100%;
+    width: 0%;
+    z-index: -1;
+}
+
+.team-persons .team-persons-box:hover::before{
+    width: 50%;
+}
+
+.team-persons-box .person-social{
+    position: relative;
+    top: 100px;
+    transition: 0.3s ease;
+    display: grid;
+    gap: 0.8rem;
+    justify-items: center;
+}
+
+.person-social .person-social-img{
+    display: flex;
+    gap: 1rem;
+}
+
+.person-social-img img{
+    height: 35px;
+}
+
+.team-persons-box a{
+    color: black;
+    text-decoration: underline;
+    font-size: clamp(0.8rem, 4vw, 1.2rem);
+}
+
+.team-persons-box .team-text{
+    gap: 0.3rem;
+    display: grid;
+}
+
+.team-text h1{
+    font-size: clamp(2.3rem, 4vw, 2rem);
+}
+
+.team-text p{
+    font-size: clamp(1rem, 4vw, 1.3rem);
+    width: 350px;
+    color: rgba(0, 0, 0, 0.432);
+}
+
+@media(max-width: 700px){
+    
+    .team-title{
+        margin-top: 1rem;
+        justify-items: center;
+        display: grid;
+        gap: 0.2rem;
+        width: 100%;
+    }
+
+    .team-title p{
+        text-align: center;
+        width: 100%;
+        line-height: 1.3rem;
+        color: rgba(0, 0, 0, 0.521);
+    }
+
+    .team-persons{
+        margin-top: 3rem;
+        width: 100%;
+        display: grid;
+        gap: 0rem;
+        justify-items: center;
+    }
+
+    .team-persons .team-persons-box{
+        border: 1px solid rgba(0, 0, 0, 0.192);
+        width: 90%;
+        height: 80%;
+        padding: 1.5rem;
+        gap: 1.5rem;
+        transition: 0.3s;
+        overflow: hidden;
+    }
+
+    .team-persons-box .person-image{
+        height: 100%;
+        width: 100%
+    }
+
+}    

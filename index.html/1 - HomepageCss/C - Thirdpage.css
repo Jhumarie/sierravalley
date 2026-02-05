@@ -1,0 +1,456 @@
+.section-3{
+    padding: 2rem 0;
+    justify-items: center;
+    width: 100%;
+}
+
+.comfort-text{
+    margin-top: 4rem;
+    height: fit-content;
+    width: 100%;
+    z-index: 100;
+    display: flex;
+    justify-content: center;
+}
+
+.comfort-text h1{
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+    font-size: clamp(1.3rem, 4vw, 2.7rem);
+    color: rgb(179, 161, 2);
+    transition: 0.3s;
+}
+
+.comfort-text h1:hover{
+    font-size: clamp(1.3rem, 4vw, 2.8rem);
+    text-shadow: 5px 5px 5px rgba(0, 0, 0, 0.247);
+}
+
+.first-layer-box{
+    margin-top: 3rem;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.text-services{
+    width: 82%;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    justify-items: center;
+    z-index: 100;
+    gap: 3rem;
+}
+
+.text-services .service-box{
+    display: grid;
+    gap: 1rem;
+}
+
+.about-text{
+    height: auto;
+    width: 100%;
+    display: grid;
+    align-items: center;
+    padding: 1.5rem;
+    background-color: rgba(225, 255, 196, 0.384);
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.459);
+    border-radius: 3px;
+    gap: 1rem;
+}
+
+.about-text .first-p{
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+    font-size: clamp(1.3rem, 4vw, 1.7rem);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.301);
+}
+
+.about-text .second-p{
+    font-family: verdana;
+    font-size: 1.2rem;
+    color: rgba(0, 0, 0, 0.555);
+}
+
+.about-text a{
+    font-family: verdana;
+    color: rgb(4, 161, 4);
+    text-decoration: none;
+    font-size: 1rem;
+    transition: 0.3s;
+    width: fit-content;
+    height: 20px;
+    width: 140px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.about-text a:hover{
+    font-size: 1.1rem;
+}
+
+.discover-box{
+    margin-top: 10rem;
+    width: 100%;
+    display: flex;
+    align-items: center;
+}
+
+.discover-box img{
+    height: 40%;
+    width: 50%;
+}
+
+.discover-text{
+    position: absolute;
+    height: 400px;
+    width: 800px; 
+    background-color: white;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.212);
+    left: 38%;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.discover-text-2{   
+    width: 500px;
+    display: grid;
+    gap: 2rem;
+}
+
+.discover-text-2 .discover-p{
+    font-family: "Poppins", sans-serif;
+    font-style: normal;
+    font-weight: 500;
+    font-size: clamp(20px, 4vw, 20px);
+    color: rgb(179, 161, 2);
+}
+
+.discover-text-2 .discover-p-2{
+    font-family: "Poppins", sans-serif;
+    font-style: normal;
+    font-weight: 100;
+    line-height: 1.5rem;
+    color: rgba(0, 0, 0, 0.644);
+    font-size: clamp(1rem, 4vw, 1.2rem);
+}
+
+.discover-text-2 a{
+    background-color: black;
+    color: white;
+    width: fit-content;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 50px;
+    width: 130px;
+    border-radius: 5px;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+.discover-text-2 a:hover{
+    font-size: 1.1rem;
+}
+
+.customer-review-box{
+    margin-top: 8rem;
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.rate-box{
+    width: fit-content;
+    display: grid;
+    gap: 1.6rem;
+    width: 30%;
+}
+
+.rate-box .rate-p-1{
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+    font-size: clamp(1.4rem, 4vw, 2.4rem); 
+    color: rgb(179, 161, 2); 
+}
+
+.rate-box .rate-p-2{
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1.3rem;
+}
+
+.rate-box-2{
+    display: flex;
+    gap: 5rem;
+}
+
+.rate-box-2 .people-count-rate{
+    display: grid;
+}
+
+.rate-box-2 .people-1{
+    font-family: "Poppins", sans-serif;
+    font-style: normal;
+    font-weight: 600;
+    font-size: 1.6rem;
+}
+
+.rate-box-2 .people-2{
+    font-family: "Poppins", sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 1rem;
+    position: relative;
+    color: rgba(0, 0, 0, 0.815);
+    bottom: 20px;
+}
+
+.rate-box-2 .people-count-rate-2{
+    display: grid;
+    gap: 1.2rem;
+}
+
+.people-count-rate-2 .people-3{
+    font-family: "Poppins", sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 1rem;
+    position: relative;
+    color: rgba(0, 0, 0, 0.815);
+    bottom: 0.8rem;
+}
+
+.people-count-rate-2 .people-4{
+    position: relative;
+    bottom: 1.5rem;
+}
+
+.person-rate-box{
+    width: 25%;
+    height: 60%;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    overflow: hidden;
+}
+
+.person-rate-box .person-name-1{
+    width: 37.5rem;
+    display: grid;
+    gap: 1.5rem;
+}
+
+.person-name-1 .person-image-2{
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.person-image-2 img{
+    border-radius: 50px;
+}
+
+.person-image-2 .customer-1{
+    font-family: "Poppins", sans-serif;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 1.4rem;
+}
+
+.person-image-2 .customer-2{
+    font-family: "Poppins", sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 1rem;
+    color: rgba(0, 0, 0, 0.726);
+}
+
+.person-review{
+    font-family: "Poppins", sans-serif;
+    font-style: normal;
+    font-weight: 500;
+    font-size: clamp(1rem, 4vw, 1.2rem);
+    position: relative;
+    width: 100%;
+    color: rgba(0, 0, 0, 0.671);
+    line-height: 1.5rem;
+}
+
+.review-button{
+    position: relative;
+    display: flex;
+    gap: 1.7rem;
+    height: 20%;
+    top: 6rem;
+}
+
+.review-button .left-button{
+    font-size: 2.1rem;
+    border: 1px solid rgba(0, 0, 0, 0.295);
+    padding: 0 1.3rem;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.review-button .right-button{
+    font-size: 2.1rem;
+    border: 1px solid rgba(0, 0, 0, 0.295);
+    padding: 0 1.3rem;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.bg-color-2{
+    position: absolute;
+    height: 85%;
+    width: 100%;
+    top: 350%;
+    background-color: rgb(255, 255, 255);
+    z-index: -100;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.24);
+}
+
+@media(max-width: 700px){
+
+    .comfort-text{
+        margin-top: 2rem;
+    }
+
+    .text-services{
+        width: 90%;
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .text-services .service-box{
+        width: 100%;
+        height: fit-content;
+        display: grid;
+        gap: 1rem;
+    }
+
+    .about-text{
+        width: 100%;
+    }
+
+    .discover-box{
+        position: relative;
+        margin-top: 3rem;
+        width: 100%;
+        display: grid;
+        align-items: center;
+        justify-items: center;
+    }
+
+    .discover-box img{
+        height: 100%;
+        width: 100%;
+    }
+
+    .discover-text{
+        position: relative;
+        padding: 1rem 0;
+        height: fit-content;
+        width: 90%; 
+        left: 0; 
+        top: -50%;
+    }
+
+    .discover-text-2{
+        position: relative;
+        width: 90%;
+        display: grid;
+        justify-items: center;
+        text-align: center;
+        gap: 2rem;
+    }
+
+   .customer-review-box{
+        margin-top: -5.7rem;
+        position: relative;     
+        width: 100%;
+        display: grid;
+        grid-template-columns: 1fr;
+        align-items: center;
+        gap: 1rem;
+        justify-items: center;
+    }
+    
+    .rate-box{
+        margin-left: 1rem;
+        width: 95%;
+        gap: 1.5rem;
+    }
+
+    .rate-box .rate-p-1{
+        width: 100%; 
+        margin-top: 0rem;
+    }
+
+    .rate-box .rate-p-2{
+        font-size: 1.1rem;
+        width: 97%; 
+    }
+
+   .person-rate-box{
+        position: relative;
+        width: 95%;
+        height: 100%;
+        margin-left: 0;
+        overflow: scroll;
+        gap: 1rem;
+        padding: 0.7rem;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.151);
+    }
+
+    .person-rate-box .person-name-1{
+        display: grid;
+        gap: 1.5rem;
+    }
+
+    .person-image-2 img{
+        height: 60px;
+        border-radius: 50px;
+    }
+
+    .person-image-2 .customer-1{
+        font-family: "Poppins", sans-serif;
+        font-style: normal;
+        font-weight: 500;
+        font-size: 1.1rem;
+    }
+
+    .person-image-2 .customer-2{
+        font-family: "Poppins", sans-serif;
+        font-style: normal;
+        font-weight: 400;
+        font-size: 1rem;
+        color: rgba(0, 0, 0, 0.726);
+    }
+
+    .person-review{
+        font-family: "Poppins", sans-serif;
+        font-style: normal;
+        font-weight: 500;
+        position: relative;
+        width: 100%;
+        color: rgba(0, 0, 0, 0.671);
+        line-height: 1.5rem;
+    }
+    
+    .review-button{
+        display: none;
+    }
+
+    .bg-color-2{
+        display: none;
+    }
+}

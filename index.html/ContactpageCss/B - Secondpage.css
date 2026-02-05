@@ -1,0 +1,344 @@
+.section-2{
+    padding: 3rem 0;
+    justify-items: center;
+    width: 100%;
+}
+
+.contact-title{
+    margin-top: 2rem;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: fit-content;
+    gap: 1rem;
+}
+
+.contact-title h1{
+    font-family: verdana;
+    font-size: clamp(2rem, 4vw, 3rem);
+    letter-spacing: 2px;
+    color: rgb(179, 161, 2);
+    transition: 0.3s;
+}
+
+.contact-title h1:hover{
+    font-size: clamp(2rem, 4vw, 3.1rem);
+    text-shadow: 5px 5px 5px rgba(0, 0, 0, 0.274);
+}
+
+.contact-title p{
+    font-family: "Poppins", sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    width: 47%;
+    text-align: center;
+    font-size: clamp(1rem, 4vw, 1.2rem);
+    line-height: 1.3rem;
+    color: rgba(0, 0, 0, 0.541);
+}
+
+.google-map{
+    margin-top: 4rem;
+    width: 100%;
+    height: 340px;
+    z-index: 100;
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+}
+
+.google-map iframe{
+    width: 97%;
+    height: 100%;
+    z-index: 100;
+    border-radius: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.507);
+}
+
+.contact-page{
+    margin-top: 5rem;
+    width: 100%;
+    height: fit-content;
+    display: flex;
+    justify-content: center;
+}
+
+.contact-page .contact-page-box-1{
+    width: 80%;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    justify-items: center;
+}
+
+.contact-page .contact-page-box{
+    border: 1px solid rgba(0, 0, 0, 0.185);
+    height: 100%;
+    padding: 1rem 1rem;
+    border-radius: 5px;
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    text-align: center;
+    background-color: white;
+}
+
+.contact-page-box img{
+    padding: 15px;
+    border-radius: 39%;
+    background-color: aliceblue;
+}
+
+.contact-page-box .contact-p1{
+    font-family: "Poppins", sans-serif;
+    font-style: normal;
+    font-weight: 600;
+    font-size: clamp(1rem, 4vw, 1.5rem);
+}
+
+.contact-page-box .contact-p2{
+    font-family: "Poppins", sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    font-size: clamp(1rem, 4vw, 1rem);
+    width: 250px;
+    color: rgba(0, 0, 0, 0.623);
+}
+
+.contact-page-box .contact-p3{
+    font-family: "Poppins", sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 1rem;
+    width: 250px;
+    color: rgb(179, 161, 2);
+    cursor: pointer;
+    padding: 10px 0;
+    border-top: 1px solid rgba(0, 0, 0, 0.212);
+    transition: 0.3s;
+}
+
+.contact-page-box .contact-p3:hover{
+    font-size: 1.1rem;
+}
+
+.form-box{
+    margin-top: 5rem;
+    height: fit-content;
+    width: 100%;
+    display: grid;
+    justify-items: center;
+    gap: 1.4rem;
+}
+
+.form-box .form-title{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    align-items: center;
+    height: fit-content;
+}
+
+.form-title h1{
+    font-family: "Poppins", sans-serif;
+    font-style: normal;
+    font-weight: 600;
+    font-size: clamp(1.4rem, 4vw, 2rem);
+    color: rgb(179, 161, 2);
+}
+
+.form-title p{
+    font-family: "Poppins", sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 1rem;
+    color: rgba(0, 0, 0, 0.555);
+}
+
+.form-box form{
+    display: grid;
+    justify-items: center;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+form input:focus{
+    background-color: rgba(231, 172, 10, 0.158);
+}
+
+form .form-1{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    gap: 1.2rem;
+}
+
+.form-1 .form-2{
+    width: 362px;
+    height: 5px;
+    padding: 1.3rem 1.4rem;
+    border-radius: 10px;
+    border: 1px solid;
+}
+
+form .form-3{
+    display: grid;
+    gap: 1.3rem;
+}
+
+.form-3 .form-4{
+    width: 744px;
+    height: 5px;
+    padding: 1.3rem 1.4rem;
+    border-radius: 10px;
+    border: 1px solid;
+}
+
+.form-3 .form-5{
+    width: 744px;
+    height: 150px;
+    padding: 1.3rem 1.4rem;
+    border-radius: 10px;
+    border: 1px solid;
+}
+
+form .consent{
+    display: flex;
+    gap: 0.5rem;
+}
+
+.consent p{
+    font-family: "Poppins", sans-serif;
+    font-style: normal;
+    font-weight: 300;
+    font-size: 1rem;
+}
+
+form button{
+    width: 750px;
+    height: 50px;
+    border-radius: 10px;
+    border: none;
+    background: rgba(219, 197, 0, 0.774);
+    font-family: verdana;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+form button:hover{
+    background: rgb(243, 227, 1);
+}
+
+.last-page{
+    margin-top: 5rem;
+    width: 100%;
+    height: 10%;
+    padding: 1rem 0;
+    display: flex;
+    justify-content: center;
+    border-top: 1px solid rgba(0, 0, 0, 0.267);
+}
+
+.last-page p{
+    font-family: "Poppins", sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    font-size: clamp(0.8rem, 4vw, 1rem);
+}
+
+@media(max-width: 700px){
+ 
+    
+   .contact-title{
+        margin-top: -2rem;
+    }
+
+    .contact-title p{
+        width: 95%;
+    }
+
+   .google-map{
+        margin-top: 2.7rem;
+        height: 300px;
+    }
+
+    .google-map iframe{
+        width: 93%;
+    }
+
+    .contact-page{
+        margin-top: 2.5rem;
+    }
+
+    .contact-page .contact-page-box-1{
+        width: 100%;
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .contact-page .contact-page-box{
+        border: 1px solid rgba(0, 0, 0, 0.445);
+        width: 80%;
+    }
+
+    .form-box{
+        margin-top: 2.5rem;
+    }
+
+    .form-box .form-title{
+        text-align: center;
+        padding: 0 1rem;
+    }
+
+    .form-title p{
+        font-size: 1rem;
+    }
+
+    form .form-1{
+        display: grid;
+        justify-content: center;
+        width: 100%;
+        gap: 1.2rem;
+    }
+
+    .form-1 .form-2{
+        width: 290px;
+    }
+
+    .form-3 .form-4{
+        width: 290px;
+    }
+
+    .form-3 .form-5{
+        width: 290px;
+    }
+
+    form .consent{
+        width: 90%;
+    }
+
+    .consent p{
+        font-family: "Poppins", sans-serif;
+        font-style: normal;
+        font-weight: 300;
+        font-size: 0.9rem;
+    }
+
+    form button{
+        width: 290px;
+    }
+
+    .last-page{
+        margin-top: 2rem;
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        border-top: 1px solid rgba(0, 0, 0, 0.267);
+    }
+}

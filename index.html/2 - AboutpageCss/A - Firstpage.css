@@ -1,0 +1,345 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgba(255, 252, 248, 0.658);
+}
+
+::-webkit-scrollbar{
+    display: none;
+}
+
+.section-1{
+    height: 60dvh;
+    background-image: url(../Home-wallpaper/homepage-img4.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+header{
+    top: 0;
+    display: grid;
+    width: 100%;
+    z-index: 100;
+    position: fixed;
+}
+
+.first-header{
+    display: flex;
+    justify-content: space-between;
+    padding: min(0.5rem, 2%);
+    align-items: center;
+    background-color: rgb(255, 255, 255);
+}
+
+.find-me{
+    display: flex;
+    gap: 1.2rem;
+    margin-left: 9%;
+}
+
+.phone p{
+    font-family: "Poppins", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+    font-size: clamp(0.5rem, 4vw, 1rem)
+}
+
+.find-me .phone{
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+.image-header{
+    display: flex;
+    gap: 3.5rem;
+    margin-right: 11rem;
+}
+
+.second-header{
+    padding: 0.7rem 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: rgba(0, 0, 0, 0.589);
+    z-index: 100;
+}
+
+.second-header .logo{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    font-family: "Poppins", sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    color: rgb(228, 205, 3);
+    font-size: 1.7rem;
+    letter-spacing: 2px;
+}
+
+.logo img{
+    border-radius: 50%;
+    animation: logoRotate 0.5s infinite linear;
+}
+
+@keyframes logoRotate {
+    from{
+        transform: rotate();
+    }
+    to{
+        transform: rotate(-360deg);
+    }
+    
+}
+
+.second-header ul{
+    display: flex;
+    gap: 2.6rem;
+}
+
+ul li, a{
+    list-style: none;
+    text-decoration: none;
+    font-family: "Poppins", sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    color: rgb(255, 255, 255);
+    font-size: 1rem;
+    letter-spacing: 2px;
+    position: relative;
+}
+
+ul a:hover{
+    color: white;
+}
+
+ul a::before{
+    content: "";
+    position: absolute;
+    height: 8%;
+    width: 0%;
+    background-color: white;
+    bottom: -10%;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+ul a:hover::before{
+    width: 100%;
+}
+
+.login-now{
+    background-color: rgb(255, 255, 255);
+    padding: 0.5% 1.8%;
+    color: black;
+    transition: 0.3s;
+    font-family: "Poppins", sans-serif;
+    font-style: normal;
+    font-weight: 700;
+    text-decoration: none;
+    font-size: 1rem;
+    letter-spacing: 1px;
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.login-now::before{
+    content: "";
+    position: absolute;
+    height: 100%;
+    width: 0%;
+    justify-items: center;
+    justify-content: center;
+    align-self: center;
+    text-align: center;
+    background-color: rgb(235, 220, 11);
+    top: 0;
+    left: 0;
+    transition: 0.3s;
+    z-index: -1;
+}
+
+.login-now:hover::before{
+    width: 100%;
+}
+
+#menu{
+    display: none;
+}
+
+.body-text{
+    position: relative;
+    top: 210px;
+    justify-items: center;
+    padding: 2rem 0;
+    background-color: rgba(0, 0, 0, 0.37);
+}
+
+.body-text h1{
+    color: white;
+    font-size: clamp(2rem, 4vw, 4rem);
+    letter-spacing: 0.3rem;
+}
+
+.body-text p{
+    font-family: "Poppins", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+    color: white;
+    width: 43%;
+    text-align: center;
+    line-height: 1.5rem;
+    font-size: clamp(0.5rem, 4vw, 1rem);;
+}
+
+@media(max-width: 700px){
+
+    .header{
+        position: fixed;
+        display: grid;
+        width: 100%;
+        height: 90%;
+        z-index: 500;
+    }
+
+    .homepage-text p{
+        font-size: 1rem;
+        margin: 0;
+    }
+
+    .homepage-text h3{
+        margin: 0;
+        display: flex;
+        gap: 1rem;
+        color: rgb(255, 255, 255);
+        letter-spacing: 2px;
+        font-family: "Poppins", sans-serif;
+        font-weight: 500;
+        font-style: normal;
+    }
+
+    .image-header{
+        display: none;
+    }
+
+    .first-header{
+        position: fixed;
+        display: flex;
+        gap: 1rem;
+        padding: 0;
+        z-index: 300;
+    }
+
+    .find-me{
+        justify-content: space-around;
+        display: flex;
+        margin-left: 0;
+        gap: 0.7rem;
+        padding: 0.5rem, 0.5rem;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.37);
+    }
+
+    .find-me .phone{
+        display: flex;
+        gap: 0.3rem;
+        align-items: center;
+    }
+
+    .phone img{ 
+        height: 27px;
+    }
+
+    .phone p{
+        font-family: "Poppins", sans-serif;
+        font-weight: 500;
+        font-style: normal;
+        font-size: 2.5vw;
+    }
+
+    #menu{
+        display: block;
+    }
+
+    .second-header{
+        position: fixed;
+        padding: 4rem 1rem;
+        width: 100%;
+        height: 100%;
+        gap: 3em;
+        top: -200%;
+        display: grid;
+        z-index: 200;
+        transition: 0.5s;
+        background-color: rgba(0, 0, 0, 0.719);
+    }
+
+    .second-header.active{
+        top: 0%;
+    }
+
+    .second-header ul{
+        display: grid;
+        gap: 2rem;
+        color: white;
+    }
+
+    .second-header .login-now{
+        padding: 3% 2%;
+        font-size: 1.2rem;
+        letter-spacing: 1px;
+        text-align: center;
+        position: relative;
+    }
+
+   .about{
+        position: absolute;
+        top: 90%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: white;
+        padding: min(0.8rem, 5%);
+        border-radius: 10rem;
+        width: 90%;
+    }
+
+    .about .about-items{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 0.3rem;
+        font-family: "Poppins", sans-serif;
+        font-style: normal;
+        font-weight: 300;
+        font-size: 2.3vh;
+        width: 17rem;
+    }
+
+    .about-items img{
+        height: 25px;
+    }
+
+    .about-items p{
+        font-size: 3vw;
+    }
+
+    .body-text{
+        display: grid;
+        top: 150px;
+        gap: 1rem;
+    }
+
+    .body-text p{   
+        width: 90%;
+        line-height: 1.1rem;
+    }
+
+}

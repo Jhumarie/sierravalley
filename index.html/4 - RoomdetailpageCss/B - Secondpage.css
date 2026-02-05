@@ -1,0 +1,480 @@
+.section-2{
+    padding: 2rem 0;
+    justify-items: center;
+    width: 100%;
+}
+
+.room-details-box{
+    margin-top: 3rem;
+    display: flex;
+    height: 100%;
+    gap: 2rem;
+    justify-content: center;
+}
+
+.room-details{
+    width: 45%;
+    display: grid;
+    gap: 2rem;
+    justify-items: center;
+}
+
+.room-details .room-details-text{
+    display: grid;
+    gap: 1rem;
+    width: 98%;
+}
+
+.room-details-text h2{
+    font-size: clamp(1.3rem, 4vw, 2rem);
+    font-weight: 200;
+    color: rgb(201, 171, 2);
+}
+
+.room-details-text h1{
+    font-size: clamp(1.5rem, 4vw, 3rem);
+    font-weight: 200;
+}
+
+.room-details .room-sqm{
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+.room-sqm .room-sqm-details{
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.room-sqm-details p{
+    font-family: "Poppins";
+    font-size: clamp(0.7rem, 4vw, 1.2rem);
+    color: rgba(0, 0, 0, 0.438);
+}
+
+.room-details .p-1{
+    font-family: "Poppins";
+    font-size: 1.1rem;
+    color: rgba(0, 0, 0, 0.74);
+    margin-top: 1rem;
+}
+
+.room-details .p-2{
+    font-family: "Poppins";
+    font-size: 1.1rem;
+    color: rgba(0, 0, 0, 0.74);
+    margin-top: 1rem;
+}
+
+.room-details .img-box-1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    width: 97%;
+    height: 400px;
+}
+
+.img-box-1 img{
+    height: 100%;
+    width: 50%;
+    border-radius: 10px;
+}
+
+.room-details .room-amenities{
+    width: 98%;
+    display: grid;
+    gap: 1.5rem;
+}
+
+.room-amenities .room-title h1{
+    font-size: clamp(1.4rem, 4vw, 3rem);
+    font-weight: 200;
+    color: rgb(201, 171, 2);
+}
+
+.room-amenities .amenities-img{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    width: fit-content;
+    gap: 3.1rem;
+    row-gap: 1.5rem;
+    width: 100%;
+}
+
+.amenities-img .amenities-box{
+    border-bottom: 1px solid rgba(0, 0, 0, 0.342);
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    width: fit-content;
+    width: 100%;
+    padding: 1rem 1rem;
+}
+
+.amenities-box p{
+    font-size: clamp(1rem, 4vw, 1.5rem);
+    font-weight: 100;
+    color: rgba(0, 0, 0, 0.534);
+}
+
+.room-details .room-features{
+    display: grid;
+    gap: 2rem;
+    width: 98%;
+}
+
+.room-features h1{
+    font-size: clamp(1.4rem, 4vw, 3rem);
+    font-weight: 200;
+    color: rgb(201, 171, 2);
+}
+
+.room-features .room-features-img{
+    width: 100%;
+    height: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.room-features-img img{
+    width: 100%;
+    height: 100%;
+    transition: 0.5s ease-in;
+}
+
+.room-features-img img:hover{
+    width: 110%;
+    height: 110%;
+}
+
+.room-features-text ul{
+    display: grid; 
+    grid-template-columns: repeat(3, 1fr);
+    row-gap: 2rem;
+    justify-items: center;
+}
+
+.room-features-text ul li{
+    color: black;
+    font-size: clamp(1rem, 4vw, 1.3rem);
+}
+
+.room-features p{
+    margin-top: 1.3rem;
+    font-family: "Poppins";
+    font-size: clamp(1rem, 4vw, 1.1rem);
+    width: 98%;
+    color: rgba(0, 0, 0, 0.596);
+    text-align: center;
+}
+
+.room-edit{
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.26);
+    justify-items: center;
+    width: 22%;
+    height: fit-content;
+    text-align: center;
+    padding: 1.5rem;
+    background-color: rgba(241, 241, 241, 0.788);
+    display: grid;
+    gap: 2rem;
+}
+
+.room-edit .book-title{
+    font-size: clamp(2rem, 4vw, 2.5rem);
+    font-weight: 200;
+    color: rgb(201, 171, 2);
+}
+
+.room-edit .sched-box{
+    width: 100%;
+    display: grid;
+    gap: 1.5rem;
+}
+
+.sched-box .sched-box-text{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem 1rem;
+    border-radius: 5px;
+    background-color: rgb(255, 255, 255);
+    justify-content: space-between;
+}
+
+.sched-box-text h1{
+    font-size: clamp(1rem, 4vw, 1.1rem);
+    font-weight: 100;
+}
+
+.sched-box-text .sched-box-edit{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.sched-box-edit input{
+    font-size: clamp(0.6rem, 4vw, 0.9rem);
+    border: none;
+    color: rgba(0, 0, 0, 0.527);
+}
+
+.sched-box-edit select{
+    font-size: clamp(0.6rem, 4vw, 0.9rem);
+    padding: 0rem 7.5rem 0rem 0rem;
+    width: 100%;
+    border: none;
+    color: rgba(0, 0, 0, 0.527);
+}
+
+.extra-service{
+    width: 100%;
+    display: grid;
+    gap: 2rem;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.37);
+}
+
+.extra-service .extra-service-title{
+    font-size: clamp(2rem, 4vw, 2.5rem);
+    font-weight: 200;    
+    color: rgb(201, 171, 2);
+}
+
+.extra-service .extra-service-box-1{
+    display: grid;
+    align-items: center;
+    gap: 1.5rem;
+    width: 100%;
+}
+
+.extra-service .extra-service-box{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.extra-service-box .extra-service-type{
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.extra-service-type h1{
+    font-weight: 200;
+    font-size: clamp(1rem, 4vw, 1.3rem);
+    color: rgba(0, 0, 0, 0.637);
+}
+
+.extra-service-box .price{
+    font-weight: 500;
+    font-size: clamp(0.7rem, 4vw, 1rem);
+    font-family: "Poppins";
+    color: rgba(0, 0, 0, 0.527);
+    margin-right: 1rem;
+}
+
+.total-box{
+    width: 100%;
+    display: grid;
+    gap: 1.5rem;
+}
+
+.total-box .total-text{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.total-text h1{
+    font-weight: 500;
+    font-size: clamp(1.2rem, 4vw, 2rem);
+    color: rgba(0, 0, 0, 0.767);
+}
+
+.total-box button{
+    padding: 1rem;
+    font-size: 1.2rem;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 400;
+    position: relative;
+    z-index: 1;
+    border: none;
+    background-color: rgb(196, 196, 196);
+    border-radius: 5px;
+    box-shadow:  0 0 10px rgba(0, 0, 0, 0.178);
+}
+
+.total-box button::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 0;
+    transition: 0.3s ease-in;
+    background-color: rgb(221, 188, 2);
+    z-index: -1;
+}
+
+.total-box button:hover::before{
+    width: 100%;
+}
+
+@media (max-width: 700px){
+
+    .section-2{
+        padding: 2rem 0;
+        justify-items: center;
+        width: 100%;
+        justify-content: center;
+    }
+
+    .room-details-box{
+        margin-top: 0rem;
+        display: grid;
+        justify-items: center;
+        width: 100%;
+        gap: 0rem;
+        padding: 1rem;
+    }
+
+    .room-details{
+        width: 100%;
+        display: grid;
+        gap: 2rem;
+        justify-items: center;
+    }
+
+    .room-details .room-details-text{
+        display: grid;
+        gap: 0.5rem;
+        width: 100%;
+    }
+
+    .room-details .img-box-1{
+        display: grid;
+        justify-content: center;
+        align-items: center;
+        gap: 1rem;
+        width: 100%;
+        height: 100%;
+    }  
+
+    .img-box-1 img{
+        height: 100%;
+        width: 100%;
+        border-radius: 10px;
+    }
+
+    .room-details .room-amenities{
+        width: 100%;
+        display: grid;
+        gap: 1.5rem;
+    }
+
+    .room-amenities .amenities-img{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        width: fit-content;
+        gap: 0rem;
+        row-gap: 2rem;
+        width: 100%;
+    }
+
+    .amenities-img .amenities-box{
+        border-bottom: 1px solid rgba(0, 0, 0, 0.342);
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        width: fit-content;
+        width: 100%;
+        padding: 1rem 0.8rem;
+    }
+
+    .room-details .room-features{
+        display: grid;
+        gap: 2rem;
+        width: 100%;
+    }
+
+    .room-features .room-features-img{
+        width: 100%;
+        height: 350px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+        border-radius: 10px;
+    }
+
+    .room-features-img img{
+        width: 100%;
+        height: 100%;
+        transition: 0.5s ease-in;
+    }
+
+    .room-features-text ul{
+        display: grid; 
+        grid-template-columns: repeat(2, 1fr);
+        justify-items: flex-start;
+        row-gap: 1.5rem;
+        gap: 2rem;
+    }
+
+    .room-features p{
+        width: 100%;
+        text-align: center;
+    }
+
+    .room-edit{
+        margin-top: 2rem;
+        width: 100%;
+        padding: 2rem 0; 
+        display: grid;
+        border-radius: 5px;
+    }
+
+    .room-edit .sched-box{
+        width: 100%;
+        display: grid;
+        gap: 1rem;  
+        justify-content: center;
+    }
+
+    .sched-box .sched-box-text{
+        align-items: center;
+        gap: 1rem;
+        padding: 1rem 0.5rem;
+    }
+
+    .sched-box-edit input{
+        border: none;
+        color: rgba(0, 0, 0, 0.527);
+    }
+
+    .sched-box-edit select{
+        padding: 0rem 4rem 0rem 0rem;
+    }
+
+    .extra-service{
+        width: 100%;
+        display: grid;
+        padding: 0.5rem;
+        gap: 2rem;
+        padding-bottom: 2rem;
+        border-bottom: 1px solid rgba(0, 0, 0, 0.37);
+    }
+
+    .total-box{
+        padding: 0 1rem;
+    }
+
+}

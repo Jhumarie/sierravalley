@@ -1,0 +1,256 @@
+.section-4{
+    padding: 2rem 0;
+    justify-items: center;
+    width: 100%;
+    background-color: rgba(172, 172, 172, 0.226);
+    margin-top: -4rem;
+}
+
+.contact-fourthpage-box{
+    width: 100%;    
+}
+
+.contact-title{
+    margin-top: 4rem;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.contact-title h1{
+    font-size: clamp(1.6rem, 4vw, 3rem);
+    font-weight: 300;
+    letter-spacing: 0.1rem;
+}
+
+.contact-title form{    
+    display: flex;
+    gap: 1rem;
+    width: 26%;
+}
+
+.contact-title form input{
+    padding: 0.8rem 2rem;
+    width: 100%;
+    border: none;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.212);
+}
+
+.contact-title form input::placeholder{
+    font-family: "Poppins";
+    letter-spacing: 0.1rem;
+}
+
+.contact-title form button{
+    padding: 0.8rem 1rem;
+    border: none;
+    background-color: rgba(212, 181, 3, 0.699);
+    font-size: 1rem;
+    font-family: "Poppins";
+    border-radius: 5px;
+    cursor: pointer;
+    color: white;
+}
+
+.contact-title form button:hover{
+    background-color: rgb(212, 181, 3);
+}
+
+.contact-services{
+    margin-top: 5rem;
+    display: flex;
+    justify-content: space-evenly;
+    height: 50%;
+}
+
+.contact-services .about-text{
+    width: 20%;
+    height: 20%;
+}
+
+.about-text h1{
+    font-weight: 100;
+    font-size: 1.5rem;
+    color: rgba(0, 0, 0, 0.705);
+}
+
+.about-text p{
+    font-family: "Poppins", sans-serif;
+    margin-top: 1rem;
+    font-size: 0.9rem;
+    letter-spacing: 0.1rem;
+    line-height: 1.8rem;
+    color: rgba(0, 0, 0, 0.541);
+}
+
+.contact-services .quick-links{
+    height: 20%;
+}
+
+.quick-links h1{
+    font-weight: 100;
+    font-size: 1.5rem;;
+    color: rgba(0, 0, 0, 0.705);
+}
+
+.quick-links .links-text{
+    display: grid;
+    margin-top: 1rem;
+    gap: 1rem;
+}
+
+.links-text a{
+    color: rgba(0, 0, 0, 0.541);
+    font-size: clamp(0.8rem, 4vw, 1rem);
+}
+
+.links-text a:hover{
+    color: goldenrod;
+}
+
+.contact-services .guest-service{
+    height: 20%;
+}
+
+.guest-service h1{
+    font-weight: 100;
+    font-size: 1.5rem;
+    color: rgba(0, 0, 0, 0.705); 
+}
+
+.guest-service .guest-text{
+    display: grid;
+    margin-top: 1rem;
+    gap: 1rem;
+}
+
+.guest-text p{
+    color: rgba(0, 0, 0, 0.541);
+    font-family: "Poppins", sans-serif;
+    font-size: clamp(0.8rem, 4vw, 1rem);
+}
+
+.contact-services .contact-us{
+    display: grid;
+    width: 10%;
+}
+
+.contact-us h1{
+    font-weight: 100;
+    font-size: 1.5rem;
+    color: rgba(0, 0, 0, 0.705);
+}
+
+.contact-us .contact-info{
+    gap: 0.7rem;
+    display: grid;
+    margin-top: 1rem;
+}
+
+.contact-info .contact-img{
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: rgba(0, 0, 0, 0.541);
+}
+
+.contact-img img{
+    width: 14%;
+}
+
+.contact-img p{
+    font-family: "Poppins", sans-serif;
+    font-size: clamp(0.8rem, 4vw, 1rem);
+    font-style: normal;
+}
+
+.last-page{
+    margin-top: 5rem;
+    width: 100%;
+    height: 10%;
+    padding: 1rem 0;
+    display: flex;
+    justify-content: center;
+    border-top: 1px solid rgba(0, 0, 0, 0.267);
+}
+
+.last-page p{
+    font-family: "Poppins", sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    font-size: clamp(0.8rem, 4vw, 1rem);
+}
+
+@media(max-width: 700px){
+
+    .section-4{
+        padding: 2rem 0;
+        justify-items: center;
+        width: 100%;
+        background-color: rgba(172, 172, 172, 0.226);
+        margin-top: -4rem;
+    }
+
+    .contact-title{
+        margin-top: 0;
+        width: 100%;
+        align-items: center;
+    }
+
+    .contact-fourthpage-box{
+        width: 100%;    
+        display: grid;
+    }
+
+    .contact-title{
+        margin-top: 0rem;
+        width: 100%;
+        display: grid;
+        justify-items: center;
+    }
+
+    .contact-title form{    
+        margin-top: 1rem;
+        width: 95%;
+    }
+
+    .contact-title form input{
+        padding: 0.2rem 1rem;
+        width: 100%;
+    }
+
+    .contact-title form input::placeholder{
+        font-family: "Poppins";
+        font-size: 0.6rem;
+        letter-spacing: 0.1rem;
+    }
+
+    .contact-title form button{
+        padding: 0.3rem 1rem;
+        font-size: 0.8rem;
+    }
+
+    .contact-services{
+        margin-top: 1rem;
+        display: grid;
+        gap: 2rem;
+        height: 100%;
+        padding: 1rem 1rem;
+    }
+
+    .contact-services .about-text{
+        width: 95%;
+    }
+
+    .last-page{
+        margin-top: 2rem;
+        width: 100%;
+        height: 10%;
+        padding: 1rem 0;
+        display: flex;
+        justify-content: center;
+        border-top: 1px solid rgba(0, 0, 0, 0.267);
+    }
+}
